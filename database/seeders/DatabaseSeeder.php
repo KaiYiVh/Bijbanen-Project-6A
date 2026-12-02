@@ -24,6 +24,7 @@ class DatabaseSeeder extends Seeder
 
         $this->call([
         BrancheSeeder::class,
+        VacatureSeeder::class,
     ]);
     }
 }
